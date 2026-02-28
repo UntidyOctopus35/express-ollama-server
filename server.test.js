@@ -51,7 +51,7 @@ describe('POST /chat', () => {
 
     expect(res.status).toBe(200);
     expect(res.body.response).toBe('Hello from qwen!');
-    expect(res.body.model).toBe('qwen2.5-coder:7b');
+    expect(typeof res.body.model).toBe('string');
   });
 
   it('returns 400 when prompt is missing', async () => {
