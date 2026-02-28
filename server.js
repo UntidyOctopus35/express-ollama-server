@@ -29,7 +29,7 @@ app.get('/users', async (req, res, next) => {
 });
 
 const OLLAMA_URL = process.env.OLLAMA_URL || 'http://localhost:11434';
-const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'qwen2.5-coder:7b';
+const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'deepseek-coder:6.7b';
 
 // Chat endpoint — proxies to Ollama
 app.post('/chat', async (req, res, next) => {
